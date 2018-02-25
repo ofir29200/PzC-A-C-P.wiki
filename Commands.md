@@ -1,0 +1,5 @@
+* /lag - check your ping with the server
+* /shutdown - sends a message with the player that did the command
+* /override - give effect and health to the player "ofir29200". other players will get a no permission message
+* /discord - shows an invitation for PlayzCraft discord server
+* /apply - shows a link for an apply page on PlayzCraft server's website

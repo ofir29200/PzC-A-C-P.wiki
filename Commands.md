@@ -4,4 +4,4 @@
 * /join-discord - shows an invitation for PlayzCraft discord server
 * /apply - shows a link for an apply page on PlayzCraft server's website
 * /GetOp - Gives new players OP
-* /Tree - TBA
+* /Tree - Gives you a tree to plant
